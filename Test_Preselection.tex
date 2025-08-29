@@ -1,0 +1,137 @@
+\documentclass[a4paper,12pt]{article}
+\usepackage{graphicx}
+\usepackage{array}
+\usepackage{geometry}
+\usepackage{fancyhdr}
+\usepackage{multicol}
+\usepackage{envmath}
+\usepackage{systeme}
+\usepackage{amsmath,amsfonts,amssymb}
+\usepackage{tikz}
+
+\geometry{top=2cm, bottom=2cm, left=2.5cm, right=2.5cm}
+\pagestyle{empty}
+\definecolor{gris}{gray}{0.85}
+ \newcommand{\surl}[1]{%
+ \colorbox{gris}{\textbf{#1}}}
+\begin{document}
+
+% En-tête avec logos et République
+\begin{center}
+\begin{tabular}{ m{4cm} m{8cm} m{4cm} }
+%\includegraphics[scale=1]{../../Users/DVE ICAMPUS/Desktop/Logotype_Universite_Nangui_Abrogoua.png} 
+\includegraphics[width=3.5cm]{Logotype_Universite_Nangui_Abrogoua.png} 
+&
+\centering
+\textbf{République de Côte d'Ivoire\\
+ UNION - DISCIPLINE - TRAVAIL}\\
+  \large 1\textsuperscript{ère} Édition\\
+ \vspace{0.8cm}
+ Samedi 10 Mai 2025\\
+ Durée : 1 heure
+&
+\raggedleft
+%\includegraphics[scale=1]{../../Users/DVE ICAMPUS/Desktop/LogoProjet.png} 
+\includegraphics[width=3.5cm]{LogoProjet.png}
+\end{tabular}
+\end{center}
+
+\vspace{0.1cm}
+\hrule
+% Titre du concours
+\begin{center}
+    \Huge\textbf{ UNA Integration Bee}\\
+    \vspace{0.2cm}
+    \Large Test de présélection au concours de calcul d'intégrales
+\end{center}
+\hrule
+\vspace{0.4cm}
+
+% Informations sur le candidat
+\noindent
+\textbf{Nom et prénom :} \dotfill \\
+\textbf{Niveau :} \dotfill{} \textbf{Numéro de téléphone :}\dotfill{}
+
+
+\vspace{0.5cm}
+\hrule
+\vspace{0.5cm}
+
+% Consignes
+\noindent
+\textbf{\surl{Consignes :}}
+\begin{itemize}
+    %\item Chaque question vaut \textbf{2 points}.
+    \item Répondez clairement à chaque question, pas besoin de  constante C au résultat final.
+    \item Le temps est limité(6min/Qs), soyez précis et rapide, encadrer vos résultats finaux.
+    \item Toute tricherie entraînera l'annulation du concours pour le candidat.
+\end{itemize}
+
+\vspace{0.1cm}
+
+% Tableau des scores
+\begin{center}
+\renewcommand{\arraystretch}{1.5}
+\begin{tabular}{|c|*{10}{c|}c|}
+\hline
+\textbf{Question} & Q1 & Q2 & Q3 & Q4 & Q5 & Q6 & Q7 & Q8 & Q9 & Q10 & \textbf{Total} \\
+\hline
+\textbf{Points} & 2 & 2 & 2 & 2 & 2 & 2 & 2 & 2 & 2 & 2 & 20 \\
+\hline
+\textbf{Score candidat} & & & & & & & & & & & \\
+\hline
+\end{tabular}
+\end{center}
+
+\vspace{0.3cm}
+
+% Les questions
+%\noindent
+%\textbf{Q1)} Que vaut $I_1 = \int \ldots$ ?\\[1cm]
+%\textbf{Q2)} Que vaut $I_2 = \int \ldots$ ?\\[1cm]
+%\textbf{Q3)} Que vaut $I_3 = \int \ldots$ ?\\[1cm]
+%\textbf{Q4)} Que vaut $I_4 = \int \ldots$ ?\\[1cm]
+%\textbf{Q5)} Que vaut $I_5 = \int \ldots$ ?\\[1cm]
+%\textbf{Q6)} Que vaut $I_6 = \int \ldots$ ?\\[1cm]
+%\textbf{Q7)} Que vaut $I_7 = \int \ldots$ ?\\[1cm]
+%\textbf{Q8)} Que vaut $I_8 = \int \ldots$ ?\\[1cm]
+%\textbf{Q9)} Que vaut $I_9 = \int \ldots$ ?\\[1cm]
+%\textbf{Q10)} Que vaut $I_{10} = \int \ldots$ ?\\
+
+\noindent
+\begin{multicols}{2}
+\noindent \textbf{Q1)} Que vaut $I_1 = \displaystyle\int e^x \left( \frac{1}{x} + \ln(x) \right) \, dx $ ? \\
+\vspace{0.5cm}
+
+\noindent \textbf{Q2)} Que vaut $I_2 = \displaystyle\int 2^{\ln(x)} \, dx$ ? \\
+\vspace{0.5cm}
+
+\noindent \textbf{Q3)} Que vaut $I_3 = \displaystyle\int_0^{1} e^{\cos^{2}(x)}e^{\sin^{2}(x)} \, dx$ ? \\
+\vspace{0.5cm}
+
+\noindent \textbf{Q4)} Que vaut $I_4 = \displaystyle\int_0^\pi \frac{x\sin(x)}{1 + \cos^2(x)} \, dx$ ? \\
+%\surl{Indication:} Changement de variable \\
+\vspace{0.5cm}
+
+\noindent \textbf{Q5)} Que vaut $I_5 =\displaystyle \int_{-5}^{5} \left| \pi - x \right| \,dx $ ?
+
+\columnbreak
+
+\noindent \textbf{Q6)} Que vaut $I_6 = \displaystyle \int_0^1 \frac{1}{1 + e^x} \, dx$ ? 
+\vspace{0.5cm}
+
+\noindent \textbf{Q7)} Que vaut $I_7 = \displaystyle\int_0^{\sqrt{\frac{\pi}{4}}} x \tan^{2}(x^2) \, dx$ ? \\
+%\surl{Indication:} Dériver $f(x) = \tan(x^2).$
+\vspace{0.5cm}
+
+\noindent \textbf{Q8)} Que vaut $I_8 = \displaystyle\int \frac{1}{1 + \cos(x)} \, dx$ ? \\
+\vspace{0.5cm}
+
+\noindent \textbf{Q9)} Que vaut $I_9 =\displaystyle \int \sqrt{1 + \sin(2x)} \, dx$ ? \\
+\vspace{0.5cm}
+
+\noindent \textbf{Q10)} $\forall n\geqslant2$, Que vaut $I_{10} = \displaystyle \int \frac{1}{x^n + x} \, dx$ \\
+%\surl{Indication:} Mettez $x$ en facteur au déno.
+\end{multicols}
+
+\end{document}
