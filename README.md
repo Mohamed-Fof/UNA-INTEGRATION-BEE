@@ -49,7 +49,6 @@ Les candidat·e·s qualifié·e·s s'affrontent en direct. Les intégrales sont 
 
 $$I_1 = \int_{0}^{1} t^{2024}(1-t^{2025})^{2025} \, dt$$
 
-$$I_2 = \int e^{t} \left(\frac{1}{t} + \log(t)\right) dt$$
 
 ---
 
@@ -111,7 +110,7 @@ Abidjan, République de Côte d'Ivoire
 
 ## 📬 Contact
 
-Pour toute question concernant le concours, veuillez contacter l'équipe organisatrice via les canaux officiels de l'UFR-SFA.
+Pour toute question concernant le concours, veuillez contacter l'équipe organisatrice.
 
 ---
 
